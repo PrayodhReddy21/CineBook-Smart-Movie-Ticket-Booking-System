@@ -1,0 +1,6 @@
+{
+  "name": "Movie Magic",
+  "description": "Cloud-based movie ticket booking platform with theater search, live seat availability, instant ticket booking, and email confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
